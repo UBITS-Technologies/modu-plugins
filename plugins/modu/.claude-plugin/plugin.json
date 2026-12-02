@@ -1,6 +1,6 @@
 {
   "name": "modu",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Run your Discord servers, Slack workspaces and WhatsApp numbers with Modu: your agent plans the change, Modu checks every step and does the work, and asks before anything risky.",
   "author": {
     "name": "UBITS LIMITED",
