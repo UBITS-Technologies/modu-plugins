@@ -5,13 +5,13 @@
     "url": "https://modu.ubits.tech"
   },
   "metadata": {
-    "description": "Modu for Claude Code: run Discord, Slack and WhatsApp from your agent."
+    "description": "Modui for Claude Code: run Discord, Slack and WhatsApp from your agent."
   },
   "plugins": [
     {
       "name": "modu",
       "source": "./plugins/modu",
-      "description": "Connects Claude Code to your Modu account (Discord servers, tickets, Slack workspaces, WhatsApp numbers) with a skill for planning changes Modu checks and applies.",
+      "description": "Connects Claude Code to your Modui account (Discord servers, tickets, Slack workspaces, WhatsApp numbers) with a skill for planning changes Modui checks and applies.",
       "category": "productivity",
       "homepage": "https://modu.ubits.tech/connect-ai"
     }
