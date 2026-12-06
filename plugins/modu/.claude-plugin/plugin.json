@@ -1,7 +1,7 @@
 {
   "name": "modu",
-  "version": "1.1.0",
-  "description": "Run your Discord servers, Slack workspaces and WhatsApp numbers with Modu: your agent plans the change, Modu checks every step and does the work, and asks before anything risky.",
+  "version": "1.2.0",
+  "description": "Run your Discord servers, Slack workspaces and WhatsApp numbers with Modui: your agent plans the change, Modui checks every step and does the work, and asks before anything risky.",
   "author": {
     "name": "UBITS LIMITED",
     "url": "https://modu.ubits.tech"
@@ -12,6 +12,7 @@
   "privacyPolicyUrl": "https://modu.ubits.tech/privacy",
   "keywords": [
     "modu",
+    "modui",
     "discord",
     "slack",
     "whatsapp",

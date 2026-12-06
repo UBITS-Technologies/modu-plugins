@@ -2,7 +2,7 @@
   "mcpServers": {
     "modu": {
       "type": "http",
-      "url": "https://modu.ubits.tech/mcp/all"
+      "url": "https://modui.co/mcp/all"
     }
   }
 }
