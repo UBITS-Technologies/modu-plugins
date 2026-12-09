@@ -1,15 +1,15 @@
 {
   "name": "modu",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Run your Discord servers, Slack workspaces and WhatsApp numbers with Modui: your agent plans the change, Modui checks every step and does the work, and asks before anything risky.",
   "author": {
     "name": "UBITS LIMITED",
-    "url": "https://modu.ubits.tech"
+    "url": "https://modui.co"
   },
-  "homepage": "https://modu.ubits.tech/connect-ai",
+  "homepage": "https://modui.co/connect-ai",
   "repository": "https://github.com/UBITS-Technologies/modu-plugins",
   "license": "MIT",
-  "privacyPolicyUrl": "https://modu.ubits.tech/privacy",
+  "privacyPolicyUrl": "https://modui.co/privacy",
   "keywords": [
     "modu",
     "modui",
